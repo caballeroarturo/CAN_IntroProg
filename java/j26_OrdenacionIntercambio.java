@@ -8,10 +8,13 @@ public class j26_OrdenacionIntercambio {
     // Aquí está el método de ordenación
     public static void burbuja(int[] arreglo) {
         int n = arreglo.length;
+        System.out.println(n);
         for (int i = 0; i < n - 1; i++) {
             // si van a reusar borrar el siguiente renglón
-            System.out.println("--- i = " + i);
+            System.out.println("------------ i = " + i);
+            System.out.println("----------------------");
             for (int j = 0; j < n - i - 1; j++) {
+                System.out.println("--- j=" + j);
                 if (arreglo[j] > arreglo[j + 1]) {
                     // si van a reusar borrar el siguiente renglón
                     //System.out.println("--- j =" + j);
